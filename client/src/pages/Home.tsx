@@ -6,11 +6,13 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { ArrowRight, Code, Zap, Users, Award } from "lucide-react";
 import { Link } from "wouter";
 import { Loader2 } from "lucide-react";
+import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 
 export default function Home() {
   const { language, t, dir } = useLanguage();
   const { data: services, isLoading: servicesLoading } = trpc.content.services.list.useQuery();
   const { data: latestArticles, isLoading: articlesLoading } = trpc.content.articles.latest.useQuery({ limit: 3 });
+  const { data: testimonials, isLoading: testimonialsLoading } = trpc.content.testimonials.list.useQuery();
 
   return (
     <div dir={dir}>
@@ -162,6 +164,30 @@ export default function Home() {
               </div>
             </>
           )}
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-16 md:py-24">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              {t("home.testimonials")}
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              {language === "ar"
+                ? "ما يقوله عملاؤنا عن خدماتنا"
+                : "What our clients say about our services"}
+            </p>
+          </div>
+
+          {testimonialsLoading ? (
+            <div className="flex justify-center py-12">
+              <Loader2 className="animate-spin text-primary" size={40} />
+            </div>
+          ) : testimonials && testimonials.length > 0 ? (
+            <TestimonialsCarousel testimonials={testimonials} />
+          ) : null}
         </div>
       </section>
 

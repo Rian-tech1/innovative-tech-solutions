@@ -74,3 +74,11 @@
 - [ ] Verify all features working correctly
 - [ ] Prepare project for publishing
 - [ ] Deliver to user with documentation
+
+
+## Bug Fixes & Issues
+- [x] Fix /services route 404 error - Create Services page
+- [x] Add testimonials carousel to home page
+- [ ] Test all routes and navigation links
+- [ ] Verify language switching works on all pages
+- [ ] Test responsive design on mobile devices
