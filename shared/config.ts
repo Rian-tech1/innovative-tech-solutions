@@ -24,7 +24,7 @@ export const FOUNDER_SOCIAL = {
   facebookPage: "https://www.facebook.com/share/16CBWydnkP/",
   telegram: "https://t.me/programeeeee",
   linkedin: "https://linkedin.com/in/rayanalshawai",
-  github: "https://github.com/rayanalshawai",
+  github: "https://github.com/Rian-tech1/Rian_tech1",
   pinterest: "https://pin.it/1s7a3o38Y",
   quora: "https://ar.quora.com/profile/Rayaan-Alshowea",
 };
@@ -36,7 +36,7 @@ export const COMPANY_SOCIAL = {
   telegram: "https://t.me/programeeeee",
   twitter: "https://twitter.com/innovativetech",
   linkedin: "https://linkedin.com/company/innovativetech",
-  github: "https://github.com/innovativetech",
+  github: "https://github.com/Rian-tech1/Rian_tech1",
   pinterest: "https://pin.it/1s7a3o38Y",
   quora: "https://ar.quora.com/profile/Rayaan-Alshowea",
   youtube: "https://youtube.com/@innovativetech",
