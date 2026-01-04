@@ -95,3 +95,9 @@
 ## Additional Services & Technologies
 - [x] Add 8+ new services to services section (11 services added)
 - [x] Add 15+ technologies to technologies section (19 technologies added)
+
+
+## Founder Bio Section
+- [x] Create professional bio section for Rayan Al-Shawai (Full Stack Designer & Developer)
+- [x] Add founder bio to About page
+- [x] Add founder profile card with professional description

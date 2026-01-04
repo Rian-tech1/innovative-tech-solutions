@@ -3,6 +3,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Loader2, Mail, Phone } from "lucide-react";
+import { FounderBio } from "@/components/FounderBio";
 
 export default function About() {
   const { language, t, dir } = useLanguage();
@@ -40,6 +41,18 @@ export default function About() {
                 ? "نحن نؤمن بأن التكنولوجيا يجب أن تكون في خدمة الإنسان، وأن الحلول البرمجية الجيدة تحتاج إلى فهم عميق لاحتياجات العملاء والسوق. لذلك نعمل بشكل وثيق مع عملائنا لفهم أهدافهم وتحديات أعمالهم، ثم نقدم حلولاً مخصصة تساعدهم على تحقيق نجاحهم."
                 : "We believe that technology should serve humanity, and good software solutions require a deep understanding of client needs and market demands. That's why we work closely with our clients to understand their goals and business challenges, then provide customized solutions that help them achieve success."}
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Founder Bio Section */}
+      <section className="py-16 md:py-24 bg-gradient-to-b from-white to-gray-50">
+        <div className="container">
+          <h2 className="text-3xl font-bold mb-12 text-center">
+            {language === "ar" ? "مؤسس الشركة" : "Our Founder"}
+          </h2>
+          <div className="max-w-5xl mx-auto">
+            <FounderBio />
           </div>
         </div>
       </section>
