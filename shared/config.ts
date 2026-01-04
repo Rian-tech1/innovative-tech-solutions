@@ -15,6 +15,33 @@ export const COMPANY_CONFIG = {
   },
 };
 
+// Founder Social Media Links
+export const FOUNDER_SOCIAL = {
+  twitter: "@Full_Stack_DR",
+  twitterUrl: "https://twitter.com/Full_Stack_DR",
+  instagram: "https://www.instagram.com/alshawea_rian",
+  facebook: "https://www.facebook.com/rayaanalshowea",
+  facebookPage: "https://www.facebook.com/share/16CBWydnkP/",
+  telegram: "https://t.me/programeeeee",
+  linkedin: "https://linkedin.com/in/rayanalshawai",
+  github: "https://github.com/rayanalshawai",
+  pinterest: "https://pin.it/1s7a3o38Y",
+  quora: "https://ar.quora.com/profile/Rayaan-Alshowea",
+};
+
+// Company Social Media Links
+export const COMPANY_SOCIAL = {
+  instagram: "https://www.instagram.com/innovativetech",
+  facebook: "https://www.facebook.com/innovativetechsolutions",
+  telegram: "https://t.me/programeeeee",
+  twitter: "https://twitter.com/innovativetech",
+  linkedin: "https://linkedin.com/company/innovativetech",
+  github: "https://github.com/innovativetech",
+  pinterest: "https://pin.it/1s7a3o38Y",
+  quora: "https://ar.quora.com/profile/Rayaan-Alshowea",
+  youtube: "https://youtube.com/@innovativetech",
+};
+
 // Color Palette
 export const COLORS = {
   primary: "#1855EA", // Royal Blue

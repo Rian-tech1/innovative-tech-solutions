@@ -2,7 +2,8 @@ import React from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Github, Linkedin, Mail, Globe } from "lucide-react";
+import { Github, Linkedin, Mail, Globe, Instagram, Facebook, Twitter, MessageCircle } from "lucide-react";
+import { FOUNDER_SOCIAL } from "@shared/config";
 
 export const FounderBio: React.FC = () => {
   const { language, dir } = useLanguage();
@@ -109,9 +110,45 @@ He is committed to continuous learning and innovation, actively participating in
               <p className="text-blue-50 text-center text-sm mb-6">{bio.subtitle}</p>
 
               {/* Social Links */}
-              <div className="flex gap-4 mt-6">
+              <div className="flex gap-4 mt-6 flex-wrap justify-center">
                 <a
-                  href="https://github.com"
+                  href={FOUNDER_SOCIAL.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"
+                  title="Instagram"
+                >
+                  <Instagram size={20} />
+                </a>
+                <a
+                  href={FOUNDER_SOCIAL.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"
+                  title="Facebook"
+                >
+                  <Facebook size={20} />
+                </a>
+                <a
+                  href={FOUNDER_SOCIAL.twitterUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"
+                  title="Twitter"
+                >
+                  <Twitter size={20} />
+                </a>
+                <a
+                  href={FOUNDER_SOCIAL.telegram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"
+                  title="Telegram"
+                >
+                  <MessageCircle size={20} />
+                </a>
+                <a
+                  href={FOUNDER_SOCIAL.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"
@@ -120,7 +157,7 @@ He is committed to continuous learning and innovation, actively participating in
                   <Github size={20} />
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href={FOUNDER_SOCIAL.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all"

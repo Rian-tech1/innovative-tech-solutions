@@ -1,7 +1,7 @@
 import React from "react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { COMPANY_CONFIG, getWhatsAppUrl, getEmailLink } from "@shared/config";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { COMPANY_CONFIG, COMPANY_SOCIAL, getWhatsAppUrl, getEmailLink } from "@shared/config";
+import { Mail, Phone, MapPin, Instagram, Facebook, Twitter, Linkedin, Github, MessageCircle } from "lucide-react";
 import { Link } from "wouter";
 
 export const Footer: React.FC = () => {
@@ -126,6 +126,69 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
             </ul>
+          </div>
+        </div>
+
+        {/* Social Media */}
+        <div className="border-t border-gray-800 py-8 mb-8">
+          <h4 className="font-semibold mb-4 text-center">
+            {language === "ar" ? "تابعنا على وسائل التواصل" : "Follow Us"}
+          </h4>
+          <div className="flex justify-center gap-6 flex-wrap">
+            <a
+              href={COMPANY_SOCIAL.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="Instagram"
+            >
+              <Instagram size={24} />
+            </a>
+            <a
+              href={COMPANY_SOCIAL.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="Facebook"
+            >
+              <Facebook size={24} />
+            </a>
+            <a
+              href={COMPANY_SOCIAL.twitter}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="Twitter"
+            >
+              <Twitter size={24} />
+            </a>
+            <a
+              href={COMPANY_SOCIAL.telegram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="Telegram"
+            >
+              <MessageCircle size={24} />
+            </a>
+            <a
+              href={COMPANY_SOCIAL.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="LinkedIn"
+            >
+              <Linkedin size={24} />
+            </a>
+            <a
+              href={COMPANY_SOCIAL.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-primary transition-colors"
+              title="GitHub"
+            >
+              <Github size={24} />
+            </a>
           </div>
         </div>
 

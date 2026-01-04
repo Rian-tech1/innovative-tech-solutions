@@ -3,9 +3,10 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { trpc } from "@/lib/trpc";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { COMPANY_CONFIG, getWhatsAppUrl, getEmailLink } from "@shared/config";
-import { Mail, Phone, MapPin, Loader2 } from "lucide-react";
+import { COMPANY_CONFIG, COMPANY_SOCIAL, getWhatsAppUrl, getEmailLink } from "@shared/config";
+import { Mail, Phone, MapPin, Loader2, Instagram, Facebook, Twitter, Linkedin, Github, MessageCircle } from "lucide-react";
 import { toast } from "sonner";
+
 
 export default function Contact() {
   const { language, t, dir } = useLanguage();
@@ -219,6 +220,69 @@ export default function Contact() {
                   </form>
                 </CardContent>
               </Card>
+            </div>
+          </div>
+
+          {/* Social Media Section */}
+          <div className="mt-12">
+            <h2 className="text-2xl font-bold mb-6 text-center">
+              {language === "ar" ? "تابعنا على وسائل التواصل" : "Follow Us on Social Media"}
+            </h2>
+            <div className="flex justify-center gap-8 flex-wrap">
+              <a
+                href={COMPANY_SOCIAL.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <Instagram size={32} className="text-primary" />
+                <span className="text-sm font-medium">Instagram</span>
+              </a>
+              <a
+                href={COMPANY_SOCIAL.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <Facebook size={32} className="text-primary" />
+                <span className="text-sm font-medium">Facebook</span>
+              </a>
+              <a
+                href={COMPANY_SOCIAL.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <Twitter size={32} className="text-primary" />
+                <span className="text-sm font-medium">Twitter</span>
+              </a>
+              <a
+                href={COMPANY_SOCIAL.telegram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <MessageCircle size={32} className="text-primary" />
+                <span className="text-sm font-medium">Telegram</span>
+              </a>
+              <a
+                href={COMPANY_SOCIAL.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <Linkedin size={32} className="text-primary" />
+                <span className="text-sm font-medium">LinkedIn</span>
+              </a>
+              <a
+                href={COMPANY_SOCIAL.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center gap-2 p-4 rounded-lg hover:bg-gray-50 transition-colors"
+              >
+                <Github size={32} className="text-primary" />
+                <span className="text-sm font-medium">GitHub</span>
+              </a>
             </div>
           </div>
 
