@@ -109,3 +109,9 @@
 - [x] Update FounderBio component with correct social links
 - [x] Add social media section to Contact page
 - [x] Add WhatsApp contact buttons throughout site
+
+
+## Deployment & Publishing
+- [ ] Push project to GitHub (Rian-tech1/innovative-tech-solutions)
+- [ ] Publish to Manus platform
+- [ ] Get custom domain link from Manus
